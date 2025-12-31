@@ -1,1 +1,1 @@
-how to likes free command
+jznnsnznznzhow to likes free command
